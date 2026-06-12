@@ -1,0 +1,591 @@
+/* =========================
+   GLOBAL
+========================= */
+
+body{
+    background:white;
+    font-family:"Segoe UI",sans-serif;
+    color:#1f2937;
+}
+
+a{
+    text-decoration:none;
+}
+
+/* =========================
+   TOP HEADER
+========================= */
+
+.top-header{
+    background:#223843;
+    padding:12px 0;
+}
+
+.social-links a{
+    color:white;
+    font-size:1.3rem;
+    margin-right:20px;
+}
+
+.emergency{
+    color:white;
+    font-size:1.1rem;
+    font-weight:500;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.main-navbar{
+    background:#ffffff;
+    padding:20px 0;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.navbar-brand img{
+    max-height:80px;
+}
+
+.nav-link{
+    color:#334155;
+    font-size:1.05rem;
+    margin-left:12px;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#0f172a;
+}
+
+/* =========================
+   COMMON SECTIONS
+========================= */
+
+/* .section-card{
+    background:#f7f7f7;
+    border:1px solid #d9d9d9;
+    border-radius:28px;
+    padding:40px;
+    margin-bottom:35px;
+} */
+
+/* =========================
+   DOCTOR / DENTIST
+========================= */
+/* 
+.profile-img{
+    width:260px;
+    height:260px;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+.section-card h2{
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+.section-card h5{
+    color:#64748b;
+    margin-bottom:20px;
+}
+
+.section-card p{
+    font-size:1.05rem;
+    line-height:1.8;
+    color:#475569;
+}
+
+.custom-btn{
+    border:none;
+    background:#1f2937;
+    color:white;
+    padding:14px 28px;
+    border-radius:999px;
+    transition:0.3s;
+}
+
+.custom-btn:hover{
+    background:#111827;
+} */
+.doctor-card{
+    display:flex;
+    overflow:hidden;
+
+    border-radius:28px;
+
+    min-height:500px;
+}
+
+.doctor-content{
+    width:55%;
+
+    background:#062f63;
+
+    color:white;
+
+    padding:80px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.doctor-content h2{
+    font-size:4rem;
+    font-weight:400;
+    margin-bottom:20px;
+}
+
+.doctor-content h5{
+    font-size:1.5rem;
+    margin-bottom:25px;
+    color:#dbeafe;
+}
+
+.doctor-content p{
+    font-size:1.25rem;
+    line-height:1.8;
+    max-width:550px;
+}
+
+.doctor-btn{
+    margin-top:40px;
+
+    width:260px;
+    height:70px;
+
+    border:2px solid white;
+    border-radius:999px;
+
+    background:transparent;
+    color:white;
+
+    font-size:1.2rem;
+    font-weight:600;
+}
+
+.doctor-image{
+    width:45%;
+}
+
+.doctor-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+@media(max-width:991px){
+
+    .doctor-card{
+        flex-direction:column;
+        height:500px;
+    }
+
+    .doctor-content,
+    .doctor-image{
+        width:100%;
+    }
+
+    .doctor-content{
+        padding:40px;
+    }
+
+    .doctor-content h2{
+        font-size:2.8rem;
+        line-height:1.2;
+    }
+}
+.name_size{
+    font-size:48px !important;
+}
+.name_text_size{
+    font-size:18px !important;
+}
+.dentist-card{
+    flex-direction: row-reverse;
+}
+/* =========================
+   LOCATION SECTION
+========================= */
+
+.location-card{
+    background:white;
+    border:1px solid #d9d9d9;
+    border-radius:28px;
+    overflow:hidden;
+}
+
+.location-info{
+    padding:45px;
+}
+
+.office-text{
+    font-size:1.1rem;
+    margin-bottom:10px;
+}
+
+.location-title{
+    font-size:3rem;
+    font-weight:500;
+    margin-bottom:10px;
+}
+
+.more-info{
+    color:#5b5b5b;
+    font-size:1.2rem;
+    text-decoration:underline;
+}
+
+.location-pill{
+    border:1px solid #bdbdbd;
+    background:transparent;
+    border-radius:999px;
+    padding:14px 28px;
+    font-size:1.05rem;
+}
+
+.location-pill i{
+    margin-right:8px;
+}
+
+.rating{
+    font-size:1.2rem;
+    margin-bottom:15px;
+}
+
+.address,
+.phone,
+.status{
+    color:#555;
+    font-size:1.1rem;
+    margin-bottom:10px;
+}
+
+.schedule-box{
+    margin-top:35px;
+
+    display:flex;
+    align-items:center;
+
+    border:1px solid #cfcfcf;
+    border-radius:999px;
+
+    overflow:hidden;
+
+    background:white;
+}
+
+.schedule-box select{
+    width:100%;
+    border:none;
+    outline:none;
+    padding:22px 24px;
+    font-size:1.05rem;
+    background:white;
+}
+
+.schedule-box button{
+    border:none;
+    background:#1f1f1f;
+    color:white;
+    font-size:1.2rem;
+    font-weight:600;
+
+    padding:22px 42px;
+}
+
+.location-map iframe{
+    width:100%;
+    height:100%;
+    min-height:620px;
+    border:none;
+}
+
+
+/* =========================
+   TESTIMONIALS
+========================= */
+
+.testimonial-heading{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.testimonial-card{
+    background:#f7f7f7;
+    border:1px solid #d9d9d9;
+    border-radius:28px;
+    padding:30px;
+    height:100%;
+}
+
+.testimonial-card h4{
+    margin-bottom:15px;
+}
+
+.testimonial-card p{
+    color:#555;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    margin-top:50px;
+    background:#223843;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:991px){
+
+    .location-title{
+        font-size:2rem;
+    }
+
+    .profile-img{
+        width:220px;
+        height:220px;
+        margin-bottom:20px;
+    }
+
+    .location-map iframe{
+        min-height:400px;
+    }
+
+    .schedule-box{
+        flex-direction:column;
+        border-radius:24px;
+    }
+
+    .schedule-box button{
+        width:100%;
+    }
+
+    .nav-link{
+        margin-left:0;
+    }
+}
+
+/* ==========================================
+   LAYOUT PATCHES FOR IMAGE 2 MATCH
+   ========================================== */
+
+/* Changes layout container background color to white */
+.location-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 28px;
+    overflow: hidden;
+}
+.location-card{
+    border:1px solid #dadce0;
+    border-radius:24px;
+    overflow:hidden;
+}
+
+.location-map{
+    border-left:1px solid #dadce0;
+}
+/* .location-card{
+    background: white !important;
+    border: 2px solid red !important;
+    border-radius: 28px !important;
+    overflow: hidden;
+    margin: 20px 0;
+} */
+
+/* Forces map to seamlessly fill its container grid */
+/* .location-map iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 520px;
+    border: none;
+    display: block;
+} */
+ .location-map{
+    overflow:hidden;
+    border-radius:0 28px 28px 0;
+}
+
+.location-map iframe{
+    width:100%;
+    height:100%;
+    min-height:520px;
+    display:block;
+    border:none;
+}
+
+/* Fixes individual pill text styling and spacing */
+.location-pill {
+    border: 1px solid #d1d5db !important;
+    border-radius: 999px !important;
+    padding: 8px 20px !important;
+    font-size: 0.95rem !important;
+    color: #374151;
+    background: transparent;
+}
+
+/* Normalizes the custom schedule input structure */
+.schedule-box {
+    border: 1px solid #e5e7eb;
+    background: #f9fafb;
+    padding: 6px;
+}
+
+.schedule-box select {
+    background: transparent !important;
+    padding: 12px 20px;
+}
+
+.schedule-box button {
+    border-radius: 999px;
+    padding: 12px 32px;
+    background: #1f2937;
+}
+
+.location-map{
+    border-radius:20px;
+    background:rgb(112, 111, 111);
+}
+
+.btn-outline-secondary{
+    border-radius:999px !important;
+    padding:12px 24px;
+    border:1px solid #bfc5cc;
+    color:#374151;
+    background:white;
+}
+
+.btn-outline-secondary:hover{
+    background:#f8fafc;
+    border-color:#bfc5cc;
+}
+
+.btn-outline-secondary{
+    border-radius:999px !important;
+    padding:12px 24px;
+
+    color:#1f2937 !important;
+    font-weight:600;
+
+    border:1px solid #c5c9cf;
+    background:white;
+}
+.pill-btn i{
+    font-size:1.15rem;
+    color:#1f2937;
+
+    width:30px;
+    height:30px;
+
+}
+
+.location-info{
+    padding:40px;
+}
+
+.office-label{
+    font-size:1.2rem;
+    color:#111827;
+    margin-bottom:10px;
+}
+
+.office-title{
+    font-size:3rem;
+    font-weight:500;
+    margin-bottom:8px;
+}
+
+.more-info{
+    color:#5b5b5b;
+    text-decoration:underline;
+    font-size:1.1rem;
+}
+
+.office-actions{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin:30px 0;
+}
+
+.office-btn{
+    border:1px solid #cfd4da;
+    background:white;
+    border-radius:999px;
+    padding:14px 26px;
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    font-size:1.1rem;
+    font-weight:600;
+    color:#1f2937;
+}
+
+.office-btn i{
+    font-size:1.2rem;
+}
+
+.office-rating{
+    margin-top:20px;
+    font-size:1.15rem;
+}
+
+.stars{
+    color:#fbbc04;
+}
+
+.office-address,
+.office-phone,
+.office-status{
+    font-size:1.1rem;
+    color:#4b5563;
+    margin-top:12px;
+}
+
+.closed{
+    color:#ef4444;
+}
+
+.schedule-container{
+    margin-top:35px;
+
+    display:flex;
+
+    border:1px solid #d1d5db;
+    border-radius:999px;
+
+    overflow:hidden;
+    background:white;
+}
+
+.schedule-container select{
+    flex:1;
+    border:none;
+    outline:none;
+    padding:18px 24px;
+    background:white;
+    font-size:1.1rem;
+}
+
+.schedule-btn{
+    border:none;
+    background:#1f1f1f;
+    color:white;
+
+    padding:18px 40px;
+
+    font-size:1.2rem;
+    font-weight:600;
+}
